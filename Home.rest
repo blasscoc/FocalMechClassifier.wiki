@@ -72,7 +72,7 @@ reproduce the results of this paper.
    The data was obtained by querying the IRIS database 
    http://ds.iris.edu/ds/nodes/dmc/data/types/events/. :label:`seismogram`
    
-.. figure:: WR1-2.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/WR1-2.png
 	    	   
    A portion of the Australian seismic network showing the location
    of the Warramunga seismic array, the map was obtained from
@@ -215,7 +215,7 @@ signed radiation pattern predicted for shear and tensile source, in a
 particular orientation.
 
 
-.. figure:: beachball.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/beachball.png
 	    	   
    Rendered in 3-dimensions, (left) the signed radiation pattern for
    a possible tensile type source. (right) Similarly for the case of
@@ -243,7 +243,7 @@ based on their spectral content.
 Existing Least Squares Methods
 ------------------------------
 
-.. figure:: ball_of_yarn.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/ball_of_yarn.png
 	 
    For event 3146815 from north1 dataset (blue) preferred nodal line estimated
    by HASH, (red) a sample from the set of acceptable estimates. :label:`yarn`
@@ -279,7 +279,7 @@ Earthquake - Learning with Kernels
 ----------------------------------
 :label:`kernels`
    
-.. figure:: svm_schematic.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/svm_schematic.png
 	    	   
    A schematic of the optimization strategy of the SVC.
    The dashed lines represent the edges of the separating margin. The blue open and
@@ -377,7 +377,7 @@ sufficient.
    with each of the support vectors are called the dual coefficients
    (see the code snippet).
 	 
-.. figure:: class_3146815_example.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/class_3146815_example.png
 
    For event 3146815 from the NorthRidge dataset. The green nodal line is 
    estimated by HASH and the red nodal line is estimated by the SVC. 
@@ -557,7 +557,7 @@ grid to find the best the quadrant with the highest initial
 correlation. This stops SciPy's default minimization [scipy]_
 getting stuck in a local minima.
 
-.. figure:: class_3146815_dc.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/class_3146815_dc.png
 
    For event 314681 from NorthRidge dataset. The green nodal line 
    estimated by HASH and the solid red line is the optimal solution for 
@@ -581,7 +581,7 @@ In Figures :ref:`class-example` and :ref:`class-dc` we have shown examples of th
 and fault plane estimation methods. In this section we want to explore the robustness of the
 algorithm and try to gain some insight into the utility of the correlation functions.
 
-.. figure:: class_3145744_norev.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/class_3145744_norev.png
 
 	    
    For event 3145744 from the NorthRidge dataset. The color scheme for 
@@ -619,7 +619,7 @@ influence the solution. Looking at the problem from this perspective
 the solution of the SVC is more reasonable.
 
 
-.. figure:: correlation.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/correlation.png
 
    The correlation score for each event in the Northridge dataset, comparing
    to event 3146815. (red) The events with maximum and minimum correlation score.
@@ -640,7 +640,7 @@ the correlation between event 3146815 and itself rotated by 90-degrees
 strike, and we see that this has low correlation, which we would
 expect.
    
-.. figure:: highlo.png
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/highlo.png
 
    The color scheme for each subplot as in Fig. :ref:`class-dc`.
    (top left) The solution for event 3146815, (top right) the solution for
