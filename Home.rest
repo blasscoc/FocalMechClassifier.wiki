@@ -64,8 +64,8 @@ reproduce the results of this paper.
 .. [#] https://github.com/blasscoc/FocalMechClassifier
 
 
-.. figure:: https://github.com/blasscoc/FocalMechClassifier/demo/images/seismogram-wr1.png
-	    	   
+.. figure:: https://github.com/blasscoc/FocalMechClassifier/blob/master/focal_mech/demo/images/seismogram-wr1.png	   
+
    A seismogram measured at the WR1 node of the Warramunga seismic array
    showing displacement due to an aftershock of the April 2007 Solomon
    Islands earthquake. The red dot indicates the first break motion.
